@@ -1,0 +1,6 @@
+{
+  "name": "Iconic Interior & Construction Development",
+  "description": "Multi-sector corporate conglomerate spanning Building Development, Interior Architecture, Bespoke Furniture, Iconic Bank, and Iconic Super Shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
